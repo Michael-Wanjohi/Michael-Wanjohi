@@ -1,0 +1,100 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="prtHgNgQTEPvFCAcTncT" name="Page-1">
+    <mxGraphModel dx="1046" dy="564" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="580" width="410" x="180" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Helvetica&quot;&gt;ATM&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font size=&quot;3&quot; face=&quot;Helvetica&quot;&gt;System&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="160" x="300" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Customer" vertex="1">
+          <mxGeometry height="60" width="30" x="80" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="ATM Service Rep" vertex="1">
+          <mxGeometry height="70" width="30" x="630" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Customer Accounts System" vertex="1">
+          <mxGeometry height="70" width="30" x="650" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-6" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Bank Manager" vertex="1">
+          <mxGeometry height="70" width="30" x="100" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Withdraw Funds&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="110" x="200" y="151" as="geometry" />
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Makes Deposit&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="110" x="200" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Manages Accounts&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="110" x="200" y="372" as="geometry" />
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Inquires customer activity" vertex="1">
+          <mxGeometry height="60" width="110" x="200" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Monitors ATM Status&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="110" x="400" y="151" as="geometry" />
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Upload transaction data" vertex="1">
+          <mxGeometry height="60" width="110" x="415" y="409" as="geometry" />
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-15" edge="1" parent="1" source="mi5HrpPXfFiNnvQeSdm_-3" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="110" y="244.62" as="sourcePoint" />
+            <mxPoint x="180" y="280.0018181818182" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-16" edge="1" parent="1" source="mi5HrpPXfFiNnvQeSdm_-4" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2159" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="230" />
+            </Array>
+            <mxPoint x="620" y="240" as="sourcePoint" />
+            <mxPoint x="510" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-18" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="mi5HrpPXfFiNnvQeSdm_-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="630" y="220" as="sourcePoint" />
+            <mxPoint x="610" y="191" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-19" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" target="mi5HrpPXfFiNnvQeSdm_-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="525" y="464" as="sourcePoint" />
+            <mxPoint x="575" y="414" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-21" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mi5HrpPXfFiNnvQeSdm_-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="130" y="470" as="sourcePoint" />
+            <mxPoint x="180" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-26" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="460" y="360" as="sourcePoint" />
+            <mxPoint x="460" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Replenishes Cash&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="110" x="400" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-28" edge="1" parent="1" source="mi5HrpPXfFiNnvQeSdm_-3" style="endArrow=classic;html=1;rounded=0;entryX=0.024;entryY=0.658;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=none;startFill=0;" target="mi5HrpPXfFiNnvQeSdm_-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="140" y="100" as="sourcePoint" />
+            <mxPoint x="510" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mi5HrpPXfFiNnvQeSdm_-29" edge="1" parent="1" source="mi5HrpPXfFiNnvQeSdm_-3" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="mi5HrpPXfFiNnvQeSdm_-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="460" y="360" as="sourcePoint" />
+            <mxPoint x="140" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
