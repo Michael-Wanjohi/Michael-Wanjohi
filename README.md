@@ -22,12 +22,18 @@ I'm a data analyst who turns raw data into clear, decision-ready insights. I cle
 | Area | Tools |
 |---|---|
 | **Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/> |
-| **Data Analysis & Visualization** | <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/> <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/> |
-| **Machine Learning** | <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/> |
+| **Data Analysis & Visualization** | <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/> <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/> <img src="https://img.shields.io/badge/R%20Shiny-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white" alt="R Shiny"/> |
+| **Machine Learning** | <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=xgboost&logoColor=white" alt="XGBoost"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/> |
 | **Financial Data** | <img src="https://img.shields.io/badge/Bloomberg-000000?style=for-the-badge&logo=bloomberg&logoColor=white" alt="Bloomberg"/> <img src="https://img.shields.io/badge/LSEG-001EFF?style=for-the-badge&logo=refinitiv&logoColor=white" alt="LSEG"/> |
 | **Workflow** | <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/> |
 
 ## 🚀 Featured Projects
+
+### 🏦 [Loan Desk: Choosing Which SBA Loans to Fund](https://github.com/Michael-Wanjohi/loan-desk-sba)
+Team capstone: a decision-support app that recommends which SBA 7(a) loans a bank should fund, flags the ones a person should review, and checks who gets passed over. Built on 478,413 public SBA loans (2010-2019) plus FRED economic data. **[Live app](https://franciscorezzonico-loan-desk-team-green.share.connect.posit.cloud/)**
+- **My part:** the random forest and XGBoost default models, the fairness audit, and the first dashboard prototype
+- **Methods:** XGBoost with Platt calibration, time-based train/validation/test split, SHAP, integer-program optimizer (HiGHS), four-fifths fairness test, R Shiny
+- **Result:** 21% more five-year profit than random order across 300 simulated banks; test PR-AUC 0.102 vs. a 0.04 baseline; a credit-access floor lifted the lowest-funded states from 0.45 to 0.75 of the best for about 0.1% of profit
 
 ### 📊 [Insurance Churn Prediction](https://github.com/Michael-Wanjohi/Predictive-Modeling-Insurance-Churn)
 Analysed 228,000+ insurance records to predict which policyholders are likely to leave.
