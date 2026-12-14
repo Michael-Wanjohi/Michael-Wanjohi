@@ -18,7 +18,7 @@ I'm a **Data Scientist** passionate about turning raw data into actionable insig
 - 🔭 Currently working on **predicting EV adoption shifts** across California & Washington ZIP codes — analysing which ZIPs stayed resilient vs. dropped off after the federal EV tax credit expired in September 2025
 - 🌱 Deepening expertise in **deep learning** and **MLOps**
 - - 💡 Interested in **healthcare analytics**, **financial modeling**, and **NLP**
-- 📫 Reach me at: **kanjohi@gmail.com**
+
 
 ---
 
